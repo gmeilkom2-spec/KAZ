@@ -10,3 +10,12 @@ dependencies {
 }
 java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+sourceSets {
+    main {
+        java.srcDirs = ['.']
+        java.include '*.java'
+        resources.srcDirs = ['.']
+        resources.include 'fabric.mod.json'
+    }
+}
