@@ -3,6 +3,7 @@ plugins {
 }
 version = '1.0.0'
 group = 'ussr'
+base { archivesName = 'ussr-mod' }
 dependencies {
     minecraft 'com.mojang:minecraft:26.3'
     implementation 'net.fabricmc:fabric-loader:0.19.5'
